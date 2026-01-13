@@ -1,0 +1,38 @@
+╔═══════════════════════════════════════════════════════════════╗
+║              PASOS FINALES - CONFIGURACIÓN EMAIL              ║
+╔═══════════════════════════════════════════════════════════════╝
+
+✅ YA HECHO:
+  - Email service configurado con Brevo
+  - SMTP Key agregado
+  - Script para crear tabla lista
+  - Endpoint de envío de certificados actualizado
+
+📝 SOLO TE FALTA:
+
+1️⃣ EDITAR email_service.py (líneas 14 y 16)
+   Cambiar "TU_EMAIL_BREVO_AQUI" por tu email de Brevo
+
+2️⃣ CREAR TABLA EN POSTGRESQL
+   cd c:\Users\stard\OneDrive\Apps\BackRedimir\BackRedimir
+   python crear_tabla_tokens.py
+
+3️⃣ REINICIAR BACKEND
+   uvicorn main:app --reload
+
+4️⃣ PROBAR SISTEMA
+   - Ir a http://localhost:5174/login
+   - Clic en "¿Olvidaste tu contraseña?"
+   - Ingresar email de admin o cliente
+   - Revisar bandeja de entrada
+   - Clic en link del email
+   - Cambiar contraseña
+
+═══════════════════════════════════════════════════════════════
+
+🎯 AHORA TIENES:
+   ✓ Recuperación de contraseña por email (admin y cliente)
+   ✓ Envío de certificados por email
+   ✓ Todo usando el mismo servicio Brevo (300 emails gratis/día)
+
+═══════════════════════════════════════════════════════════════
